@@ -1,0 +1,262 @@
+{
+  "apartment": {
+    "name": "Small Apartment",
+    "price": 50000,
+    "monthly_income": 500,
+    "description": "A cozy one-bedroom apartment in the city",
+    "emoji": "🏠",
+    "type": "residential",
+    "upkeep_cost": 50,
+    "appreciation_rate": 0.002,
+    "requirements": {
+      "level": 1
+    },
+    "capacity": 1,
+    "location": "Downtown"
+  },
+  "house": {
+    "name": "Family House",
+    "price": 150000,
+    "monthly_income": 1200,
+    "description": "A spacious family home with a garden",
+    "emoji": "🏡",
+    "type": "residential",
+    "upkeep_cost": 120,
+    "appreciation_rate": 0.003,
+    "requirements": {
+      "level": 5
+    },
+    "capacity": 4,
+    "location": "Suburbs"
+  },
+  "mansion": {
+    "name": "Luxury Mansion",
+    "price": 500000,
+    "monthly_income": 3500,
+    "description": "An opulent mansion with premium amenities",
+    "emoji": "🏰",
+    "type": "residential",
+    "upkeep_cost": 400,
+    "appreciation_rate": 0.004,
+    "requirements": {
+      "level": 15,
+      "reputation": 50
+    },
+    "capacity": 12,
+    "location": "Elite District"
+  },
+  "penthouse": {
+    "name": "City Penthouse",
+    "price": 800000,
+    "monthly_income": 5000,
+    "description": "Luxury penthouse with panoramic city views",
+    "emoji": "🏙️",
+    "type": "residential",
+    "upkeep_cost": 600,
+    "appreciation_rate": 0.005,
+    "requirements": {
+      "level": 20,
+      "reputation": 100,
+      "total_wealth": 1000000
+    },
+    "capacity": 8,
+    "location": "City Center"
+  },
+  "shop": {
+    "name": "Retail Shop",
+    "price": 100000,
+    "monthly_income": 800,
+    "description": "A commercial retail space downtown",
+    "emoji": "🏪",
+    "type": "commercial",
+    "upkeep_cost": 200,
+    "appreciation_rate": 0.003,
+    "requirements": {
+      "level": 8
+    },
+    "capacity": 5,
+    "location": "Shopping District"
+  },
+  "restaurant": {
+    "name": "Upscale Restaurant",
+    "price": 250000,
+    "monthly_income": 2000,
+    "description": "High-end dining establishment",
+    "emoji": "🍽️",
+    "type": "commercial",
+    "upkeep_cost": 500,
+    "appreciation_rate": 0.002,
+    "requirements": {
+      "level": 12,
+      "business_experience": 50
+    },
+    "capacity": 100,
+    "location": "Entertainment District"
+  },
+  "office": {
+    "name": "Office Building",
+    "price": 750000,
+    "monthly_income": 5000,
+    "description": "A modern office building in the business district",
+    "emoji": "🏢",
+    "type": "commercial",
+    "upkeep_cost": 800,
+    "appreciation_rate": 0.004,
+    "requirements": {
+      "level": 18,
+      "business_experience": 100
+    },
+    "capacity": 200,
+    "location": "Business District"
+  },
+  "mall": {
+    "name": "Shopping Mall",
+    "price": 2000000,
+    "monthly_income": 12000,
+    "description": "Large shopping complex with multiple stores",
+    "emoji": "🏬",
+    "type": "commercial",
+    "upkeep_cost": 2000,
+    "appreciation_rate": 0.003,
+    "requirements": {
+      "level": 25,
+      "business_experience": 200,
+      "total_wealth": 3000000
+    },
+    "capacity": 1000,
+    "location": "Commercial Hub"
+  },
+  "warehouse": {
+    "name": "Industrial Warehouse",
+    "price": 200000,
+    "monthly_income": 1500,
+    "description": "A large warehouse for storage and distribution",
+    "emoji": "🏭",
+    "type": "industrial",
+    "upkeep_cost": 300,
+    "appreciation_rate": 0.002,
+    "requirements": {
+      "level": 10
+    },
+    "capacity": 50,
+    "location": "Industrial Zone"
+  },
+  "factory": {
+    "name": "Manufacturing Plant",
+    "price": 600000,
+    "monthly_income": 4000,
+    "description": "High-tech manufacturing facility",
+    "emoji": "🏗️",
+    "type": "industrial",
+    "upkeep_cost": 800,
+    "appreciation_rate": 0.003,
+    "requirements": {
+      "level": 16,
+      "industrial_experience": 75
+    },
+    "capacity": 150,
+    "location": "Industrial Complex"
+  },
+  "hotel": {
+    "name": "Boutique Hotel",
+    "price": 1200000,
+    "monthly_income": 8000,
+    "description": "Luxury hotel with premium services",
+    "emoji": "🏨",
+    "type": "hospitality",
+    "upkeep_cost": 1500,
+    "appreciation_rate": 0.004,
+    "requirements": {
+      "level": 22,
+      "hospitality_experience": 100,
+      "reputation": 150
+    },
+    "capacity": 80,
+    "location": "Tourism District"
+  },
+  "casino": {
+    "name": "Private Casino",
+    "price": 3000000,
+    "monthly_income": 20000,
+    "description": "Exclusive gambling establishment",
+    "emoji": "🎰",
+    "type": "entertainment",
+    "upkeep_cost": 3000,
+    "appreciation_rate": 0.005,
+    "requirements": {
+      "level": 30,
+      "gambling_experience": 500,
+      "reputation": 250,
+      "total_wealth": 5000000
+    },
+    "capacity": 200,
+    "location": "Entertainment Complex"
+  },
+  "farm": {
+    "name": "Agricultural Farm",
+    "price": 300000,
+    "monthly_income": 2200,
+    "description": "Productive farmland for sustainable income",
+    "emoji": "🚜",
+    "type": "agricultural",
+    "upkeep_cost": 400,
+    "appreciation_rate": 0.001,
+    "requirements": {
+      "level": 12
+    },
+    "capacity": 30,
+    "location": "Rural Area"
+  },
+  "vineyard": {
+    "name": "Wine Vineyard",
+    "price": 800000,
+    "monthly_income": 5500,
+    "description": "Premium vineyard producing fine wines",
+    "emoji": "🍇",
+    "type": "agricultural",
+    "upkeep_cost": 700,
+    "appreciation_rate": 0.006,
+    "requirements": {
+      "level": 20,
+      "agricultural_experience": 100,
+      "reputation": 75
+    },
+    "capacity": 50,
+    "location": "Wine Country"
+  },
+  "tech_hub": {
+    "name": "Technology Center",
+    "price": 1500000,
+    "monthly_income": 10000,
+    "description": "Innovation hub for tech companies",
+    "emoji": "💻",
+    "type": "technology",
+    "upkeep_cost": 1200,
+    "appreciation_rate": 0.008,
+    "requirements": {
+      "level": 25,
+      "tech_experience": 150,
+      "education_level": "advanced"
+    },
+    "capacity": 300,
+    "location": "Tech District"
+  },
+  "resort": {
+    "name": "Luxury Resort",
+    "price": 5000000,
+    "monthly_income": 35000,
+    "description": "World-class resort destination",
+    "emoji": "🏖️",
+    "type": "hospitality",
+    "upkeep_cost": 5000,
+    "appreciation_rate": 0.007,
+    "requirements": {
+      "level": 35,
+      "hospitality_experience": 300,
+      "reputation": 400,
+      "total_wealth": 10000000
+    },
+    "capacity": 500,
+    "location": "Paradise Island"
+  }
+}

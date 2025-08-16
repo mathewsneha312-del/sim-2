@@ -1,0 +1,151 @@
+{
+  "currency": {
+    "money": "💰",
+    "dollar": "💵",
+    "bank": "🏦",
+    "credit_card": "💳",
+    "chart_up": "📈",
+    "chart_down": "📉",
+    "coins": "🪙"
+  },
+  "cryptocurrency": {
+    "bitcoin": "₿",
+    "ethereum": "Ξ",
+    "crypto": "💎",
+    "mining": "⛏️",
+    "blockchain": "🔗",
+    "wallet": "👛"
+  },
+  "activities": {
+    "work": "💼",
+    "mining": "⛏️",
+    "gambling": "🎰",
+    "shopping": "🛒",
+    "trading": "📊",
+    "building": "🏗️"
+  },
+  "properties": {
+    "house": "🏠",
+    "apartment": "🏢",
+    "mansion": "🏰",
+    "shop": "🏪",
+    "office": "🏢",
+    "factory": "🏭",
+    "warehouse": "🏬",
+    "hotel": "🏨",
+    "casino": "🎰",
+    "farm": "🚜"
+  },
+  "games": {
+    "dice": "🎲",
+    "cards": "🃏",
+    "slot_machine": "🎰",
+    "lottery": "🎫",
+    "poker": "♠️",
+    "blackjack": "🃏",
+    "roulette": "🎡"
+  },
+  "social": {
+    "marriage": "💍",
+    "heart": "❤️",
+    "gift": "🎁",
+    "handshake": "🤝",
+    "reputation": "🏆",
+    "friends": "👥",
+    "party": "🎉"
+  },
+  "crime": {
+    "mask": "🎭",
+    "police": "👮",
+    "jail": "🔒",
+    "robbery": "💰",
+    "heist": "🏦",
+    "thief": "🥷"
+  },
+  "items": {
+    "laptop": "💻",
+    "phone": "📱",
+    "car": "🚗",
+    "tools": "🔧",
+    "coffee": "☕",
+    "energy": "⚡",
+    "lucky_charm": "🍀",
+    "suit": "👔"
+  },
+  "seasons": {
+    "spring": "🌸",
+    "summer": "☀️",
+    "fall": "🍂",
+    "winter": "❄️",
+    "holiday": "🎄",
+    "new_year": "🎊"
+  },
+  "status": {
+    "success": "✅",
+    "error": "❌",
+    "warning": "⚠️",
+    "info": "ℹ️",
+    "loading": "⏳",
+    "cooldown": "⏰",
+    "locked": "🔒",
+    "unlocked": "🔓"
+  },
+  "levels": {
+    "beginner": "🌱",
+    "intermediate": "🌿",
+    "advanced": "🌳",
+    "expert": "🏆",
+    "master": "👑",
+    "legend": "⭐"
+  },
+  "admin": {
+    "admin": "👨‍💼",
+    "mod": "🛡️",
+    "settings": "⚙️",
+    "tools": "🔧",
+    "ban": "🔨",
+    "warning": "⚠️"
+  },
+  "market": {
+    "bull": "🐂",
+    "bear": "🐻",
+    "rocket": "🚀",
+    "crash": "💥",
+    "pump": "📈",
+    "dump": "📉",
+    "volatility": "⚡"
+  },
+  "achievements": {
+    "first_time": "🥇",
+    "milestone": "🎯",
+    "rare": "💎",
+    "legendary": "🌟",
+    "trophy": "🏆",
+    "medal": "🏅"
+  },
+  "notifications": {
+    "bell": "🔔",
+    "mail": "📧",
+    "message": "💬",
+    "alert": "🚨",
+    "reminder": "📅"
+  },
+  "navigation": {
+    "left": "⬅️",
+    "right": "➡️",
+    "up": "⬆️",
+    "down": "⬇️",
+    "back": "🔙",
+    "forward": "▶️"
+  },
+  "misc": {
+    "question": "❓",
+    "exclamation": "❗",
+    "star": "⭐",
+    "sparkles": "✨",
+    "fire": "🔥",
+    "gem": "💎",
+    "crown": "👑",
+    "shield": "🛡️"
+  }
+}

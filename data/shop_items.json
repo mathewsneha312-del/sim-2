@@ -1,0 +1,252 @@
+{
+  "tools": {
+    "name": "Mining Tools",
+    "price": 500,
+    "description": "Improve your mining efficiency by 10%",
+    "emoji": "⛏️",
+    "type": "tool",
+    "effects": {
+      "mining_efficiency": 1.1,
+      "mining_success_rate": 1.05
+    },
+    "requirements": {
+      "level": 1
+    },
+    "stackable": false
+  },
+  "laptop": {
+    "name": "Gaming Laptop",
+    "price": 2000,
+    "description": "A high-end laptop for better work productivity",
+    "emoji": "💻",
+    "type": "electronics",
+    "effects": {
+      "work_efficiency": 1.15,
+      "xp_bonus": 1.1
+    },
+    "requirements": {
+      "level": 5
+    },
+    "stackable": false
+  },
+  "car": {
+    "name": "Sports Car",
+    "price": 25000,
+    "description": "A flashy sports car to show off your wealth",
+    "emoji": "🏎️",
+    "type": "vehicle",
+    "effects": {
+      "reputation_bonus": 10,
+      "prestige": 1.2
+    },
+    "requirements": {
+      "level": 10,
+      "total_wealth": 50000
+    },
+    "stackable": false
+  },
+  "house": {
+    "name": "Luxury House",
+    "price": 100000,
+    "description": "A beautiful mansion with all amenities",
+    "emoji": "🏰",
+    "type": "property",
+    "effects": {
+      "daily_bonus": 1.25,
+      "bank_interest": 1.1,
+      "reputation_bonus": 25
+    },
+    "requirements": {
+      "level": 15,
+      "total_wealth": 150000
+    },
+    "stackable": false
+  },
+  "coffee": {
+    "name": "Premium Coffee",
+    "price": 50,
+    "description": "Boost your energy for work (+25% next work earnings)",
+    "emoji": "☕",
+    "type": "consumable",
+    "effects": {
+      "work_bonus": 1.25,
+      "duration_hours": 2
+    },
+    "requirements": {
+      "level": 1
+    },
+    "stackable": true,
+    "max_stack": 10
+  },
+  "energy_drink": {
+    "name": "Energy Drink",
+    "price": 75,
+    "description": "Reduce work cooldown by 30 minutes",
+    "emoji": "⚡",
+    "type": "consumable",
+    "effects": {
+      "cooldown_reduction": 1800,
+      "work_bonus": 1.1
+    },
+    "requirements": {
+      "level": 3
+    },
+    "stackable": true,
+    "max_stack": 5
+  },
+  "lucky_charm": {
+    "name": "Lucky Charm",
+    "price": 1000,
+    "description": "Increases gambling luck by 15% for 24 hours",
+    "emoji": "🍀",
+    "type": "consumable",
+    "effects": {
+      "gambling_luck": 1.15,
+      "duration_hours": 24
+    },
+    "requirements": {
+      "level": 8
+    },
+    "stackable": true,
+    "max_stack": 3
+  },
+  "vip_pass": {
+    "name": "VIP Casino Pass",
+    "price": 5000,
+    "description": "Access to high-roller games and better odds",
+    "emoji": "🎫",
+    "type": "access",
+    "effects": {
+      "vip_access": true,
+      "gambling_bonus": 1.2,
+      "max_bet_increase": 2.0
+    },
+    "requirements": {
+      "level": 12,
+      "reputation": 50
+    },
+    "stackable": false
+  },
+  "business_suit": {
+    "name": "Business Suit",
+    "price": 800,
+    "description": "Professional attire for better work opportunities",
+    "emoji": "👔",
+    "type": "clothing",
+    "effects": {
+      "work_bonus": 1.1,
+      "reputation_bonus": 5,
+      "job_promotion_chance": 1.3
+    },
+    "requirements": {
+      "level": 6
+    },
+    "stackable": false
+  },
+  "smartphone": {
+    "name": "Latest Smartphone",
+    "price": 1200,
+    "description": "Stay connected and boost your trading efficiency",
+    "emoji": "📱",
+    "type": "electronics",
+    "effects": {
+      "trading_bonus": 1.1,
+      "market_info_access": true,
+      "notification_priority": true
+    },
+    "requirements": {
+      "level": 4
+    },
+    "stackable": false
+  },
+  "gym_membership": {
+    "name": "Premium Gym Membership",
+    "price": 300,
+    "description": "Stay fit and increase your work stamina",
+    "emoji": "🏋️",
+    "type": "service",
+    "effects": {
+      "stamina_bonus": 1.15,
+      "health_bonus": 1.1,
+      "work_efficiency": 1.05
+    },
+    "requirements": {
+      "level": 2
+    },
+    "stackable": false,
+    "monthly_cost": 50
+  },
+  "private_jet": {
+    "name": "Private Jet",
+    "price": 500000,
+    "description": "Ultimate luxury and prestige item",
+    "emoji": "✈️",
+    "type": "vehicle",
+    "effects": {
+      "prestige": 2.0,
+      "reputation_bonus": 100,
+      "travel_bonus": 1.5,
+      "daily_bonus": 1.1
+    },
+    "requirements": {
+      "level": 25,
+      "total_wealth": 1000000,
+      "reputation": 200
+    },
+    "stackable": false
+  },
+  "crypto_miner": {
+    "name": "ASIC Crypto Miner",
+    "price": 3000,
+    "description": "Professional mining equipment for serious miners",
+    "emoji": "🖥️",
+    "type": "tool",
+    "effects": {
+      "mining_efficiency": 1.5,
+      "mining_success_rate": 1.2,
+      "crypto_bonus": 1.25
+    },
+    "requirements": {
+      "level": 10,
+      "mining_experience": 100
+    },
+    "stackable": true,
+    "max_stack": 3
+  },
+  "insurance_policy": {
+    "name": "Wealth Protection Insurance",
+    "price": 2500,
+    "description": "Protects 50% of your wealth from theft and losses",
+    "emoji": "🛡️",
+    "type": "service",
+    "effects": {
+      "theft_protection": 0.5,
+      "loss_protection": 0.3,
+      "peace_of_mind": true
+    },
+    "requirements": {
+      "level": 15,
+      "total_wealth": 25000
+    },
+    "stackable": false,
+    "monthly_cost": 100
+  },
+  "trading_bot": {
+    "name": "AI Trading Bot",
+    "price": 10000,
+    "description": "Automated trading system for passive crypto gains",
+    "emoji": "🤖",
+    "type": "software",
+    "effects": {
+      "passive_trading": true,
+      "trading_efficiency": 1.3,
+      "market_analysis": true,
+      "auto_profit": 0.01
+    },
+    "requirements": {
+      "level": 20,
+      "trading_experience": 500
+    },
+    "stackable": false
+  }
+}

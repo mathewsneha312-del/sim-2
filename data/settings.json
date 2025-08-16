@@ -1,0 +1,9 @@
+{
+  "economy_multiplier": 1.0,
+  "work_cooldown": 3600,
+  "mine_cooldown": 7200,
+  "daily_cooldown": 72000,
+  "max_daily_bonus": 1000,
+  "default_balance": 1000,
+  "interest_rate": 0.02
+}

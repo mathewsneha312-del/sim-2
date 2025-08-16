@@ -1,0 +1,147 @@
+{
+  "cryptocurrencies": {
+    "Bitcoin": {
+      "price": 45000.0,
+      "price_change": 0.0,
+      "volume": 28000000000,
+      "market_cap": 850000000000,
+      "symbol": "BTC",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.08,
+      "circulating_supply": 19000000,
+      "max_supply": 21000000,
+      "description": "The first and most well-known cryptocurrency"
+    },
+    "Ethereum": {
+      "price": 3200.0,
+      "price_change": 0.0,
+      "volume": 15000000000,
+      "market_cap": 380000000000,
+      "symbol": "ETH",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.10,
+      "circulating_supply": 120000000,
+      "max_supply": null,
+      "description": "Smart contract platform and cryptocurrency"
+    },
+    "Litecoin": {
+      "price": 180.0,
+      "price_change": 0.0,
+      "volume": 2000000000,
+      "market_cap": 13000000000,
+      "symbol": "LTC",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.12,
+      "circulating_supply": 73000000,
+      "max_supply": 84000000,
+      "description": "Digital silver to Bitcoin's gold"
+    },
+    "Dogecoin": {
+      "price": 0.25,
+      "price_change": 0.0,
+      "volume": 800000000,
+      "market_cap": 33000000000,
+      "symbol": "DOGE",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.15,
+      "circulating_supply": 132000000000,
+      "max_supply": null,
+      "description": "The meme cryptocurrency that became serious"
+    },
+    "Cardano": {
+      "price": 1.20,
+      "price_change": 0.0,
+      "volume": 3000000000,
+      "market_cap": 40000000000,
+      "symbol": "ADA",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.11,
+      "circulating_supply": 33000000000,
+      "max_supply": 45000000000,
+      "description": "Third-generation blockchain platform"
+    },
+    "Polkadot": {
+      "price": 28.50,
+      "price_change": 0.0,
+      "volume": 1500000000,
+      "market_cap": 28000000000,
+      "symbol": "DOT",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.13,
+      "circulating_supply": 980000000,
+      "max_supply": null,
+      "description": "Multi-chain blockchain platform"
+    },
+    "Chainlink": {
+      "price": 24.80,
+      "price_change": 0.0,
+      "volume": 1200000000,
+      "market_cap": 11000000000,
+      "symbol": "LINK",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.14,
+      "circulating_supply": 470000000,
+      "max_supply": 1000000000,
+      "description": "Decentralized oracle network"
+    },
+    "Stellar": {
+      "price": 0.35,
+      "price_change": 0.0,
+      "volume": 600000000,
+      "market_cap": 8500000000,
+      "symbol": "XLM",
+      "last_update": "2025-01-01T00:00:00",
+      "trend": "neutral",
+      "volatility": 0.16,
+      "circulating_supply": 24000000000,
+      "max_supply": 50000000000,
+      "description": "Cross-border payment platform"
+    }
+  },
+  "market_indices": {
+    "total_market_cap": 1200000000000,
+    "24h_volume": 50000000000,
+    "btc_dominance": 0.42,
+    "eth_dominance": 0.18,
+    "fear_greed_index": 50,
+    "last_updated": "2025-01-01T00:00:00"
+  },
+  "market_events": {
+    "active_events": [],
+    "recent_events": [],
+    "scheduled_events": []
+  },
+  "trading_pairs": {
+    "BTC/USD": {
+      "base": "BTC",
+      "quote": "USD",
+      "last_price": 45000.0,
+      "bid": 44950.0,
+      "ask": 45050.0,
+      "spread": 100.0
+    },
+    "ETH/USD": {
+      "base": "ETH",
+      "quote": "USD",
+      "last_price": 3200.0,
+      "bid": 3195.0,
+      "ask": 3205.0,
+      "spread": 10.0
+    },
+    "ETH/BTC": {
+      "base": "ETH",
+      "quote": "BTC",
+      "last_price": 0.071,
+      "bid": 0.0709,
+      "ask": 0.0711,
+      "spread": 0.0002
+    }
+  }
+}

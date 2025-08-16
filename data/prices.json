@@ -1,0 +1,82 @@
+{
+  "Bitcoin": {
+    "price": 45000.0,
+    "price_change": 0.0,
+    "volume": 28000000000,
+    "market_cap": 850000000000,
+    "symbol": "BTC",
+    "last_update": "2025-08-16T05:34:33.345680",
+    "trend": "neutral",
+    "volatility": 0.08
+  },
+  "Ethereum": {
+    "price": 3200.0,
+    "price_change": 0.0,
+    "volume": 15000000000,
+    "market_cap": 380000000000,
+    "symbol": "ETH",
+    "last_update": "2025-08-16T05:34:33.345688",
+    "trend": "neutral",
+    "volatility": 0.1
+  },
+  "Litecoin": {
+    "price": 180.0,
+    "price_change": 0.0,
+    "volume": 2000000000,
+    "market_cap": 13000000000,
+    "symbol": "LTC",
+    "last_update": "2025-08-16T05:34:33.345690",
+    "trend": "neutral",
+    "volatility": 0.12
+  },
+  "Dogecoin": {
+    "price": 0.25,
+    "price_change": 0.0,
+    "volume": 800000000,
+    "market_cap": 33000000000,
+    "symbol": "DOGE",
+    "last_update": "2025-08-16T05:34:33.345691",
+    "trend": "neutral",
+    "volatility": 0.15
+  },
+  "Cardano": {
+    "price": 1.2,
+    "price_change": 0.0,
+    "volume": 3000000000,
+    "market_cap": 40000000000,
+    "symbol": "ADA",
+    "last_update": "2025-08-16T05:34:33.345693",
+    "trend": "neutral",
+    "volatility": 0.11
+  },
+  "Polkadot": {
+    "price": 28.5,
+    "price_change": 0.0,
+    "volume": 1500000000,
+    "market_cap": 28000000000,
+    "symbol": "DOT",
+    "last_update": "2025-08-16T05:34:33.345694",
+    "trend": "neutral",
+    "volatility": 0.13
+  },
+  "Chainlink": {
+    "price": 24.8,
+    "price_change": 0.0,
+    "volume": 1200000000,
+    "market_cap": 11000000000,
+    "symbol": "LINK",
+    "last_update": "2025-08-16T05:34:33.345695",
+    "trend": "neutral",
+    "volatility": 0.14
+  },
+  "Stellar": {
+    "price": 0.35,
+    "price_change": 0.0,
+    "volume": 600000000,
+    "market_cap": 8500000000,
+    "symbol": "XLM",
+    "last_update": "2025-08-16T05:34:33.345697",
+    "trend": "neutral",
+    "volatility": 0.16
+  }
+}

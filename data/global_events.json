@@ -1,0 +1,23 @@
+{
+  "work_bonus": {
+    "name": "Economic Boom",
+    "description": "Companies are hiring! Work pays 100% more.",
+    "start_time": "2025-08-16T05:54:15.257238",
+    "end_time": "2025-08-16T06:39:15.257238",
+    "effects": {
+      "work_multiplier": 2.0
+    },
+    "admin_triggered": false
+  },
+  "mining_boost": {
+    "name": "Mining Fever",
+    "description": "Mining equipment is super efficient! Double mining rewards.",
+    "start_time": "2025-08-16T05:54:53.035653",
+    "end_time": "2025-08-16T07:09:53.035653",
+    "effects": {
+      "mine_multiplier": 2.0,
+      "mining_success_rate": 1.2
+    },
+    "admin_triggered": false
+  }
+}

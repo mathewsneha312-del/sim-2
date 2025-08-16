@@ -1,0 +1,102 @@
+{
+  "bot_settings": {
+    "economy_multiplier": 1.0,
+    "work_cooldown": 3600,
+    "mine_cooldown": 7200,
+    "daily_cooldown": 72000,
+    "max_daily_bonus": 1000,
+    "default_balance": 1000,
+    "interest_rate": 0.02
+  },
+  "rate_limits": {
+    "global_requests_per_minute": 100,
+    "user_requests_per_minute": 30,
+    "economy_commands_per_minute": 10,
+    "gambling_commands_per_minute": 5,
+    "admin_commands_per_minute": 20
+  },
+  "market_settings": {
+    "base_volatility": 0.05,
+    "max_volatility": 0.15,
+    "trend_persistence": 0.7,
+    "auto_update_interval": 3600,
+    "crash_probability": 0.02,
+    "pump_probability": 0.02
+  },
+  "gambling_settings": {
+    "blackjack_house_edge": 0.02,
+    "slots_return_rate": 0.85,
+    "lottery_ticket_price": 100,
+    "max_bet_percentage": 0.1
+  },
+  "social_settings": {
+    "gift_fee_rate": 0.02,
+    "marriage_fee_rate": 0.01,
+    "max_daily_gifts": 5000,
+    "reputation_cooldown": 86400
+  },
+  "property_settings": {
+    "transaction_fee": 0.05,
+    "rent_collection_interval": 86400,
+    "appreciation_rate": 0.002,
+    "depreciation_rate": 0.001
+  },
+  "crime_settings": {
+    "rob_success_rate": 0.6,
+    "heist_success_rate": 0.4,
+    "jail_time_minutes": 20,
+    "max_steal_percentage": 0.05
+  },
+  "level_settings": {
+    "xp_per_level": 100,
+    "max_level": 100,
+    "level_bonus_multiplier": 0.05,
+    "prestige_threshold": 100
+  },
+  "seasonal_settings": {
+    "enable_seasonal_bonuses": true,
+    "enable_holiday_events": true,
+    "seasonal_shop_items": true,
+    "seasonal_job_bonuses": true
+  },
+  "api_settings": {
+    "enable_api": true,
+    "default_rate_limit": 60,
+    "max_key_lifetime_days": 365,
+    "require_authentication": true
+  },
+  "notification_settings": {
+    "enable_webhooks": true,
+    "price_change_threshold": 10,
+    "event_notifications": true,
+    "status_updates": true
+  },
+  "backup_settings": {
+    "auto_backup_enabled": true,
+    "backup_interval_hours": 24,
+    "max_backup_count": 7,
+    "backup_directory": "backups"
+  },
+  "security_settings": {
+    "enable_rate_limiting": true,
+    "enable_captcha": false,
+    "max_violations_before_ban": 5,
+    "ban_duration_minutes": 300
+  },
+  "feature_flags": {
+    "enable_trading": true,
+    "enable_gambling": true,
+    "enable_crime": true,
+    "enable_marriage": true,
+    "enable_properties": true,
+    "enable_mining": true,
+    "enable_jobs": true,
+    "enable_seasonal": true
+  },
+  "maintenance": {
+    "maintenance_mode": false,
+    "maintenance_message": "SimCoin is currently undergoing maintenance. Please try again later.",
+    "allowed_users": [],
+    "estimated_duration": "30 minutes"
+  }
+}
